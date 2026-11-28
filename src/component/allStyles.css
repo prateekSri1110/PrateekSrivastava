@@ -13,3 +13,161 @@
 .mside img {
     width: 10px;
 }
+
+.qualification-section {
+    padding: 1.5rem 0;
+}
+
+.qualification-heading {
+    margin-bottom: 2.25rem;
+}
+
+.qualification-kicker {
+    display: inline-block;
+    color: #27548A;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.qualification-heading h2 {
+    margin: 0.35rem 0 0.5rem;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 800;
+}
+
+.qualification-heading p {
+    margin: 0;
+    color: #667085;
+}
+
+.qualification-card {
+    overflow: hidden;
+    border: 1px solid rgba(39, 84, 138, 0.12);
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 14px 40px rgba(12, 9, 80, 0.08);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.qualification-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 48px rgba(12, 9, 80, 0.14);
+}
+
+.qualification-card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    min-height: 86px;
+    padding: 1.25rem 1.5rem;
+    color: #fff;
+    background: linear-gradient(135deg, #27548A, #0C0950);
+}
+
+.qualification-card-header h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.qualification-icon {
+    display: inline-grid;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.12);
+    font-size: 1.25rem;
+}
+
+.qualification-card-body {
+    padding: 1.5rem;
+}
+
+.qualification-timeline {
+    display: grid;
+    gap: 0;
+}
+
+.qualification-item {
+    position: relative;
+    padding: 0 0 1.55rem 1.35rem;
+    border-left: 2px solid #e7edf6;
+}
+
+.qualification-item:last-child {
+    padding-bottom: 0;
+    border-left-color: transparent;
+}
+
+.timeline-dot {
+    position: absolute;
+    top: 0.3rem;
+    left: -7px;
+    width: 12px;
+    height: 12px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    background: #27548A;
+    box-shadow: 0 0 0 2px #27548A;
+}
+
+.qualification-year {
+    display: inline-block;
+    margin-bottom: 0.45rem;
+    color: #27548A;
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.qualification-item h4 {
+    margin: 0 0 0.35rem;
+    font-size: 1.02rem;
+    font-weight: 800;
+}
+
+.qualification-institution {
+    margin: 0 0 0.25rem;
+    color: #344054;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.qualification-location {
+    display: flex;
+    align-items: center;
+    gap: 0.38rem;
+    margin: 0;
+    color: #667085;
+    font-size: 0.84rem;
+}
+
+.current-badge {
+    float: right;
+    margin-top: -0.1rem;
+    padding: 0.22rem 0.55rem;
+    border-radius: 999px;
+    color: #16815b;
+    background: #daf5e8;
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+@media (max-width: 767.98px) {
+    .qualification-grid {
+        max-width: 560px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .qualification-card-header {
+        min-height: 78px;
+    }
+}
