@@ -1,4 +1,4 @@
-import Prateek_Srivastava from "../assets/Prateek Srivastava.pdf";
+import Prateek_Srivastava from "../assets/Prateek_Srivastava.pdf";
 
 export default function PDF() {
     return (
